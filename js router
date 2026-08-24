@@ -1,0 +1,22 @@
+/**
+ * SPA Router Controller for PlantCare & Herbal Intelligence
+ */
+const router = {
+    navigate: function(viewKey) {
+        const appView = document.getElementById('app-view');
+        if (window.views && window.views[viewKey]) {
+            appView.innerHTML = window.views[viewKey];
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            
+            // Close mobile menu if open
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+            }
+        } else {
+            console.warn(`View '${viewKey}' not found.`);
+        }
+    }
+};
+
+window.router = router;

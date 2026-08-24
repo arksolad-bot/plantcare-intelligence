@@ -1,0 +1,205 @@
+/**
+ * Application View Templates
+ */
+window.views = {
+    identify: `
+        <div class="max-w-4xl mx-auto px-4 py-16 text-center space-y-8 animate-fadeIn">
+            <div class="w-20 h-20 bg-natural/10 text-natural rounded-3xl mx-auto flex items-center justify-center text-3xl shadow-sm">
+                <i class="fa-solid fa-camera"></i>
+            </div>
+            <div class="space-y-3">
+                <span class="text-xs font-bold text-natural uppercase tracking-widest bg-leaf-soft/20 px-3 py-1 rounded-full">AI Scanner Module</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-forest">Plant & Leaf Identification Scanner</h1>
+                <p class="text-forest/70 max-w-xl mx-auto">Upload or capture a photograph of your plant or leaf for instant species recognition and botanical metrics.</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl border-2 border-dashed border-leaf-soft/40 shadow-sm max-w-xl mx-auto space-y-6">
+                <div class="space-y-2">
+                    <i class="fa-solid fa-cloud-arrow-up text-4xl text-natural"></i>
+                    <p class="text-sm font-medium text-forest">Drag & Drop plant photo here, or browse files</p>
+                    <p class="text-xs text-forest/50">Supports JPG, PNG up to 15MB</p>
+                </div>
+                <button onclick="alert('Camera AI Engine connection initialized. Connect your custom model endpoint here.')" class="px-8 py-3.5 rounded-full bg-natural text-white font-semibold shadow-md hover:bg-forest transition-all">
+                    Take Photo / Upload Image
+                </button>
+            </div>
+        </div>
+    `,
+
+    doctor: `
+        <div class="max-w-4xl mx-auto px-4 py-16 text-center space-y-8 animate-fadeIn">
+            <div class="w-20 h-20 bg-natural/10 text-natural rounded-3xl mx-auto flex items-center justify-center text-3xl shadow-sm">
+                <i class="fa-solid fa-stethoscope"></i>
+            </div>
+            <div class="space-y-3">
+                <span class="text-xs font-bold text-natural uppercase tracking-widest bg-leaf-soft/20 px-3 py-1 rounded-full">Plant Doctor & Pathology</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-forest">Disease Diagnosis & Pest Detection</h1>
+                <p class="text-forest/70 max-w-xl mx-auto">Describe symptoms or snap affected leaves to receive expert pathology analysis and organic treatment prescriptions.</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl border border-leaf-soft/20 shadow-sm max-w-xl mx-auto text-left space-y-4">
+                <label class="block text-sm font-semibold text-forest">Describe plant symptoms or pest problem:</label>
+                <textarea rows="4" placeholder="e.g. Yellow spots on lower leaves, powdery white coating on stems..." class="w-full p-4 rounded-2xl bg-cream-warm border border-leaf-soft/30 focus:outline-none focus:border-natural text-sm"></textarea>
+                <button onclick="alert('Plant Doctor AI consultation queued successfully.')" class="w-full py-3.5 rounded-xl bg-natural text-white font-semibold shadow-md hover:bg-forest transition-all">
+                    Run Diagnostic Analysis
+                </button>
+            </div>
+        </div>
+    `,
+
+    garden: `
+        <div class="max-w-5xl mx-auto px-4 py-16 space-y-8 animate-fadeIn">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                    <span class="text-xs font-bold text-natural uppercase tracking-widest bg-leaf-soft/20 px-3 py-1 rounded-full">Garden Management</span>
+                    <h1 class="text-3xl font-extrabold text-forest mt-2">My Garden Portfolio</h1>
+                </div>
+                <button onclick="alert('Add new plant modal placeholder.')" class="px-5 py-2.5 rounded-full bg-natural text-white text-sm font-semibold shadow-md">
+                    <i class="fa-solid fa-plus mr-2"></i> Add Plant to Garden
+                </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-leaf-soft/20 shadow-sm space-y-3">
+                    <div class="h-40 rounded-xl overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-bold text-forest text-lg">Balcony Tomato</h3>
+                    <p class="text-xs text-forest/70">Health: Excellent • Next Watering: Tomorrow</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-leaf-soft/20 shadow-sm space-y-3">
+                    <div class="h-40 rounded-xl overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1509423350716-97f9360b4e09?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="font-bold text-forest text-lg">Bitter Leaf (Vernonia amigdalina)</h3>
+                    <p class="text-xs text-forest/70">Health: Good • Medicinal Harvest Ready</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-leaf-soft/20 shadow-sm space-y-3 flex flex-col items-center justify-center text-center p-8 border-dashed border-2">
+                    <i class="fa-solid fa-circle-plus text-3xl text-natural mb-2"></i>
+                    <h4 class="font-bold text-forest text-sm">Add Another Plant</h4>
+                    <p class="text-xs text-forest/50">Track watering schedules and growth milestones.</p>
+                </div>
+            </div>
+        </div>
+    `,
+
+    library: `
+        <div class="max-w-6xl mx-auto px-4 py-16 space-y-8 animate-fadeIn">
+            <div class="text-center max-w-2xl mx-auto space-y-3">
+                <span class="text-xs font-bold text-natural uppercase tracking-widest bg-leaf-soft/20 px-3 py-1 rounded-full">Botanical Knowledge</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-forest">Comprehensive Plant Library</h1>
+                <p class="text-forest/70">Search thousands of verified botanical profiles, growing requirements, and care guides.</p>
+            </div>
+            <div class="relative max-w-md mx-auto">
+                <input type="text" placeholder="Search plant species, scientific name..." class="w-full px-5 py-3.5 pl-12 rounded-full bg-white border border-leaf-soft/30 shadow-sm text-sm focus:outline-none focus:border-natural">
+                <i class="fa-solid fa-search absolute left-4 top-4 text-forest/40"></i>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-5 rounded-2xl border border-leaf-soft/20 shadow-sm space-y-3">
+                    <div class="h-36 rounded-xl overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-bold text-forest">Aloe Barbadensis</h4>
+                    <p class="text-xs text-earth">Succulent • Medicinal</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-leaf-soft/20 shadow-sm space-y-3">
+                    <div class="h-36 rounded-xl overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1614594975525-e45190c55d0b?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-bold text-forest">Ocimum gratissimum</h4>
+                    <p class="text-xs text-earth">Herb • Scent Leaf</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-leaf-soft/20 shadow-sm space-y-3">
+                    <div class="h-36 rounded-xl overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1463936575829-25148e1db1b8?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-bold text-forest">Azadirachta indica</h4>
+                    <p class="text-xs text-earth">Tree • Neem</p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-leaf-soft/20 shadow-sm space-y-3">
+                    <div class="h-36 rounded-xl overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1525498128493-380d1990a112?auto=format&fit=crop&q=80&w=500" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="font-bold text-forest">Psidium guajava</h4>
+                    <p class="text-xs text-earth">Fruit Tree • Guava</p>
+                </div>
+            </div>
+        </div>
+    `,
+
+    herbal: `
+        <div class="max-w-5xl mx-auto px-4 py-16 space-y-8 animate-fadeIn">
+            <div class="text-center max-w-2xl mx-auto space-y-3">
+                <span class="text-xs font-bold text-natural uppercase tracking-widest bg-leaf-soft/20 px-3 py-1 rounded-full">Phytomedicine & Heritage</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-forest">Herbal Plants & African Herb Knowledge</h1>
+                <p class="text-forest/75">Discover traditional botanical wisdom, pharmacological properties, and preparation guidelines for West African healing plants.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-3xl border border-leaf-soft/20 shadow-sm space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 rounded-2xl bg-natural/10 text-natural flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-mortar-pestle"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-forest text-lg">Vernonia amygdalina (Bitter Leaf)</h3>
+                            <span class="text-xs text-earth">Traditional Phytomedicine</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-forest/70 leading-relaxed">Widely utilized across West Africa for metabolic support, digestive wellness, and immune modulation.</p>
+                </div>
+                <div class="bg-white p-6 rounded-3xl border border-leaf-soft/20 shadow-sm space-y-4">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 rounded-2xl bg-natural/10 text-natural flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-spa"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-bold text-forest text-lg">Xylopia aethiopica (Ethiopian Pepper)</h3>
+                            <span class="text-xs text-earth">Spices & Medicinal Roots</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-forest/70 leading-relaxed">Valued in traditional formulations for respiratory health, antimicrobial applications, and postpartum care.</p>
+                </div>
+            </div>
+        </div>
+    `,
+
+    health: `
+        <div class="max-w-4xl mx-auto px-4 py-16 text-center space-y-8 animate-fadeIn">
+            <div class="w-20 h-20 bg-natural/10 text-natural rounded-3xl mx-auto flex items-center justify-center text-3xl shadow-sm">
+                <i class="fa-solid fa-heart-pulse"></i>
+            </div>
+            <div class="space-y-3">
+                <span class="text-xs font-bold text-natural uppercase tracking-widest bg-leaf-soft/20 px-3 py-1 rounded-full">Monitoring Hub</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-forest">Plant Health Monitoring</h1>
+                <p class="text-forest/70 max-w-xl mx-auto">Real-time health tracking, moisture index dashboards, and automated care reminders for your entire garden ecosystem.</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl border border-leaf-soft/20 shadow-sm max-w-xl mx-auto space-y-4 text-left">
+                <div class="flex justify-between items-center p-4 bg-cream-warm rounded-2xl">
+                    <span class="font-semibold text-sm text-forest">Overall Garden Vitality</span>
+                    <span class="text-natural font-bold text-sm">96% (Optimal)</span>
+                </div>
+                <div class="flex justify-between items-center p-4 bg-cream-warm rounded-2xl">
+                    <span class="font-semibold text-sm text-forest">Pending Watering Alerts</span>
+                    <span class="text-earth font-bold text-sm">2 Plants</span>
+                </div>
+            </div>
+        </div>
+    `,
+
+    community: `
+        <div class="max-w-4xl mx-auto px-4 py-16 text-center space-y-8 animate-fadeIn">
+            <div class="w-20 h-20 bg-natural/10 text-natural rounded-3xl mx-auto flex items-center justify-center text-3xl shadow-sm">
+                <i class="fa-solid fa-users"></i>
+            </div>
+            <div class="space-y-3">
+                <span class="text-xs font-bold text-natural uppercase tracking-widest bg-leaf-soft/20 px-3 py-1 rounded-full">Botanical Community</span>
+                <h1 class="text-3xl sm:text-4xl font-extrabold text-forest">Gardeners & Herbalists Forum</h1>
+                <p class="text-forest/70 max-w-xl mx-auto">Connect with master gardeners, botanists, and traditional herbal practitioners worldwide to share discoveries and advice.</p>
+            </div>
+            <div class="bg-white p-8 rounded-3xl border border-leaf-soft/20 shadow-sm max-w-xl mx-auto text-left space-y-4">
+                <div class="p-4 bg-cream-warm rounded-2xl space-y-1">
+                    <span class="text-xs text-earth font-semibold">Discussion #124</span>
+                    <h4 class="font-bold text-forest text-sm">Best organic methods for controlling whiteflies on indoor tomatoes?</h4>
+                    <p class="text-xs text-forest/60">Started by Dr. Adebayo • 14 replies</p>
+                </div>
+            </div>
+        </div>
+    `
+};

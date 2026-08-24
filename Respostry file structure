@@ -1,0 +1,11 @@
+plantcare-intelligence/
+├── index.html
+├── package.json
+├── README.md
+├── assets/
+│   └── css/
+│       └── main.css
+└── js/
+    ├── app.js
+    ├── router.js
+    └── views.js

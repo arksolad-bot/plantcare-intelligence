@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlantCare & Herbal Intelligence</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: '#1E3F20',
+                        natural: '#2D5A27',
+                        'leaf-soft': '#A3B18A',
+                        'cream-warm': '#F7F4EF',
+                        earth: '#8B5A2B',
+                        'earth-light': '#D4A373'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body class="bg-cream-warm text-forest font-sans antialiased selection:bg-leaf-soft selection:text-white">
+
+    <!-- DESKTOP & MOBILE HEADER -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-leaf-soft/20 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center space-x-3 cursor-pointer" onclick="router.navigate('home')">
+                    <div class="w-10 h-10 rounded-full bg-natural flex items-center justify-center text-white shadow-md">
+                        <i class="fa-solid fa-seedling text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="text-lg font-bold tracking-tight text-forest block leading-none">PlantCare</span>
+                        <span class="text-xs font-medium text-earth uppercase tracking-widest block mt-1">& Herbal Intelligence</span>
+                    </div>
+                </div>
+
+                <nav class="hidden lg:flex items-center space-x-1 xl:space-x-6">
+                    <button onclick="router.navigate('home')" class="nav-link text-sm font-medium text-forest hover:text-natural transition-colors px-3 py-2 rounded-lg">Home</button>
+                    <button onclick="router.navigate('identify')" class="nav-link text-sm font-medium text-forest hover:text-natural transition-colors px-3 py-2 rounded-lg">Identify</button>
+                    <button onclick="router.navigate('doctor')" class="nav-link text-sm font-medium text-forest hover:text-natural transition-colors px-3 py-2 rounded-lg">Plant Doctor</button>
+                    <button onclick="router.navigate('garden')" class="nav-link text-sm font-medium text-forest hover:text-natural transition-colors px-3 py-2 rounded-lg">My Garden</button>
+                    <button onclick="router.navigate('library')" class="nav-link text-sm font-medium text-forest hover:text-natural transition-colors px-3 py-2 rounded-lg">Plant Library</button>
+                    <button onclick="router.navigate('herbal')" class="nav-link text-sm font-medium text-forest hover:text-natural transition-colors px-3 py-2 rounded-lg">Herbal Plants</button>
+                    <button onclick="router.navigate('health')" class="nav-link text-sm font-medium text-forest hover:text-natural transition-colors px-3 py-2 rounded-lg">Plant Health</button>
+                    <button onclick="router.navigate('community')" class="nav-link text-sm font-medium text-forest hover:text-natural transition-colors px-3 py-2 rounded-lg">Community</button>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <button onclick="router.navigate('identify')" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full bg-natural hover:bg-forest text-white font-medium text-sm shadow-md transition-all duration-200 transform hover:scale-[1.02]">
+                        <i class="fa-solid fa-camera mr-2"></i> AI Plant Scanner
+                    </button>
+                    <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-forest hover:bg-cream-warm focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-b border-leaf-soft/20 px-4 pt-2 pb-6 space-y-2 shadow-lg">
+            <button onclick="router.navigate('home')" class="block w-full text-left px-4 py-2.5 rounded-lg text-forest font-medium hover:bg-cream-warm">Home</button>
+            <button onclick="router.navigate('identify')" class="block w-full text-left px-4 py-2.5 rounded-lg text-forest font-medium hover:bg-cream-warm">Identify</button>
+            <button onclick="router.navigate('doctor')" class="block w-full text-left px-4 py-2.5 rounded-lg text-forest font-medium hover:bg-cream-warm">Plant Doctor</button>
+            <button onclick="router.navigate('garden')" class="block w-full text-left px-4 py-2.5 rounded-lg text-forest font-medium hover:bg-cream-warm">My Garden</button>
+            <button onclick="router.navigate('library')" class="block w-full text-left px-4 py-2.5 rounded-lg text-forest font-medium hover:bg-cream-warm">Plant Library</button>
+            <button onclick="router.navigate('herbal')" class="block w-full text-left px-4 py-2.5 rounded-lg text-forest font-medium hover:bg-cream-warm">Herbal Plants</button>
+            <button onclick="router.navigate('health')" class="block w-full text-left px-4 py-2.5 rounded-lg text-forest font-medium hover:bg-cream-warm">Plant Health</button>
+            <button onclick="router.navigate('community')" class="block w-full text-left px-4 py-2.5 rounded-lg text-forest font-medium hover:bg-cream-warm">Community</button>
+            <div class="pt-2">
+                <button onclick="router.navigate('identify')" class="w-full flex items-center justify-center px-5 py-3 rounded-xl bg-natural text-white font-medium shadow-md">
+                    <i class="fa-solid fa-camera mr-2"></i> AI Plant Scanner
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN APP VIEW CONTAINER -->
+    <main id="app-view">
+        <div id="view-home" class="animate-fadeIn">
+            <!-- HERO SECTION -->
+            <section class="relative overflow-hidden py-16 lg:py-24 bg-gradient-to-b from-white to-cream-warm">
+                <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                            <div class="inline-flex items-center space-x-2 bg-leaf-soft/20 text-natural px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                                <span>Powered by Advanced Botanical AI</span>
+                            </div>
+                            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-forest tracking-tight leading-tight">
+                                Know Your Plant.<br>
+                                Understand Its Health.<br>
+                                <span class="text-natural">Grow It Better.</span>
+                            </h1>
+                            <p class="text-lg sm:text-xl text-forest/80 max-w-2xl mx-auto lg:mx-0 font-normal leading-relaxed">
+                                “Identify plants, understand plant problems, discover useful herbs, and manage your garden with intelligent plant-care tools.”
+                            </p>
+                            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-4">
+                                <button onclick="router.navigate('identify')" class="w-full sm:w-auto px-8 py-4 rounded-full bg-natural hover:bg-forest text-white font-semibold shadow-lg transition-all flex items-center justify-center space-x-3">
+                                    <i class="fa-solid fa-camera text-lg"></i>
+                                    <span>Identify a Plant</span>
+                                </button>
+                                <button onclick="router.navigate('doctor')" class="w-full sm:w-auto px-8 py-4 rounded-full bg-white border-2 border-natural/30 hover:border-natural text-forest font-semibold shadow-sm transition-all flex items-center justify-center space-x-3">
+                                    <i class="fa-solid fa-stethoscope text-lg text-natural"></i>
+                                    <span>Check Plant Health</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-5 relative">
+                            <div class="bg-white p-6 rounded-3xl shadow-xl border border-leaf-soft/20 space-y-4">
+                                <div class="h-64 rounded-2xl overflow-hidden relative shadow-inner">
+                                    <img src="https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&q=80&w=800" class="w-full h-full object-cover">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent flex items-end p-4">
+                                        <div class="text-white">
+                                            <span class="bg-natural/80 text-xs px-2.5 py-1 rounded-md font-medium">AI Diagnosis Active</span>
+                                            <h3 class="font-semibold text-lg mt-1">Monstera Deliciosa</h3>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="grid grid-cols-3 gap-3 text-center">
+                                    <div class="bg-cream-warm p-3 rounded-xl border border-leaf-soft/10">
+                                        <span class="block text-xs text-forest/60">Health Score</span>
+                                        <span class="font-bold text-natural text-lg">94%</span>
+                                    </div>
+                                    <div class="bg-cream-warm p-3 rounded-xl border border-leaf-soft/10">
+                                        <span class="block text-xs text-forest/60">Moisture</span>
+                                        <span class="font-bold text-earth text-lg">Optimal</span>
+                                    </div>
+                                    <div class="bg-cream-warm p-3 rounded-xl border border-leaf-soft/10">
+                                        <span class="block text-xs text-forest/60">Light</span>
+                                        <span class="font-bold text-forest text-lg">Bright</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-forest text-white/80 py-12 border-t border-forest">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-xs text-white/50">
+            &copy; 2026 PlantCare & Herbal Intelligence. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- MOBILE BOTTOM NAVIGATION BAR -->
+    <nav class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white border-t border-leaf-soft/20 shadow-lg py-2 px-4">
+        <div class="grid grid-cols-5 gap-1 text-center">
+            <button onclick="router.navigate('identify')" class="flex flex-col items-center justify-center py-1 text-forest/70 hover:text-natural">
+                <i class="fa-solid fa-camera text-base mb-0.5"></i>
+                <span class="text-[10px] font-medium">Scan</span>
+            </button>
+            <button onclick="router.navigate('garden')" class="flex flex-col items-center justify-center py-1 text-forest/70 hover:text-natural">
+                <i class="fa-solid fa-seedling text-base mb-0.5"></i>
+                <span class="text-[10px] font-medium">Garden</span>
+            </button>
+            <button onclick="router.navigate('library')" class="flex flex-col items-center justify-center py-1 text-forest/70 hover:text-natural">
+                <i class="fa-solid fa-book-open text-base mb-0.5"></i>
+                <span class="text-[10px] font-medium">Plants</span>
+            </button>
+            <button onclick="router.navigate('doctor')" class="flex flex-col items-center justify-center py-1 text-forest/70 hover:text-natural">
+                <i class="fa-solid fa-stethoscope text-base mb-0.5"></i>
+                <span class="text-[10px] font-medium">Doctor</span>
+            </button>
+            <button onclick="router.navigate('community')" class="flex flex-col items-center justify-center py-1 text-forest/70 hover:text-natural">
+                <i class="fa-solid fa-user-circle text-base mb-0.5"></i>
+                <span class="text-[10px] font-medium">Profile</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- External Modular Scripts -->
+    <script src="js/router.js"></script>
+    <script src="js/views.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "plantcare-herbal-intelligence",
+  "version": "1.0.0",
+  "description": "AI-powered botanical and plant-health platform combining scientific intelligence with traditional herbal knowledge.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'Static site ready for deployment'"
+  },
+  "keywords": [
+    "botanical",
+    "plant-care",
+    "phytomedicine",
+    "herbal",
+    "ai-scanner"
+  ],
+  "author": "Emmanuel Olabode Uthman",
+  "license": "MIT"
+}
